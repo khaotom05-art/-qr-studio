@@ -1,0 +1,9 @@
+:root {
+  color-scheme: light;
+  font-family: 'Noto Sans Thai', 'Sarabun', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+}
